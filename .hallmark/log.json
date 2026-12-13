@@ -1,6 +1,79 @@
 [
-  { "date": "2026-07-18", "macrostructure": "Photographic", "theme": "carnival", "drop": "pressroom", "enrichment": "user photograph (H6 fold, poster-treated)", "brief": "oss.vicente.services · Carnival variant C — PROMOTED to index.html" },
-  { "date": "2026-07-18", "macrostructure": "Bento Grid", "theme": "carnival", "drop": "citrus-riot", "enrichment": "user photograph (tile)", "brief": "oss.vicente.services · Carnival variant B (carnival-b.html)" },
-  { "date": "2026-07-18", "macrostructure": "Marquee Hero", "theme": "carnival", "drop": "cold-snap", "enrichment": "user photograph (poster-treated)", "brief": "oss.vicente.services · Carnival variant A (carnival-a.html)" },
-  { "date": "2026-07-18", "macrostructure": "Ecosystem Index", "theme": "Newsprint", "enrichment": "user photograph (H2 diptych)", "brief": "oss.vicente.services · Newsprint broadsheet — preserved as newsprint.html" }
+ {
+  "date": "2026-12-13",
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "prompt": "Lead the open-source homepage with engineering leadership. Use the projects as evidence, in my own voice.",
+  "shape": "Long Document",
+  "genre": "editorial",
+  "job": "hire",
+  "theme": "brand",
+  "brand": "Humanist",
+  "draw": "a707c5",
+  "axes": "light/serif/botanical green",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "colophon",
+  "imagery": "Owner photograph, natural",
+  "photos": [
+   "vicente-reig-speaking.jpg"
+  ],
+  "entry": "See my work links to the Netlify ledger case",
+  "fingerprint": "Left-margin|Two-column asymmetric|Hairline|Solid|Tightly cropped to the grid|None",
+  "sections": [
+   "Stage",
+   "Statement",
+   "Split",
+   "Index",
+   "Rows",
+   "Letter close",
+   "Colophon"
+  ],
+  "signature": "Vicente at the lectern facing the Humanist marker on “keep shipping”",
+  "waived": [],
+  "kept": "All six original IDs and the photograph. Four headings rewritten. The sorbet-baml repository replaces a verified 404.",
+  "sweep": {
+   "before": {
+    "fail": 5,
+    "reflex": 7
+   },
+   "after": {
+    "fail": 0,
+    "reflex": 0
+   },
+   "note": "Gate 58 counted 90 words across the experiment and terminal sections. Direct file font warning dismissed after byte comparison of all five HTTP captures."
+  }
+ },
+ {
+  "date": "2026-07-18",
+  "macrostructure": "Photographic",
+  "theme": "carnival",
+  "drop": "pressroom",
+  "enrichment": "user photograph (H6 fold, poster-treated)",
+  "brief": "oss.vicente.services · Carnival variant C — PROMOTED to index.html"
+ },
+ {
+  "date": "2026-07-18",
+  "macrostructure": "Bento Grid",
+  "theme": "carnival",
+  "drop": "citrus-riot",
+  "enrichment": "user photograph (tile)",
+  "brief": "oss.vicente.services · Carnival variant B (carnival-b.html)"
+ },
+ {
+  "date": "2026-07-18",
+  "macrostructure": "Marquee Hero",
+  "theme": "carnival",
+  "drop": "cold-snap",
+  "enrichment": "user photograph (poster-treated)",
+  "brief": "oss.vicente.services · Carnival variant A (carnival-a.html)"
+ },
+ {
+  "date": "2026-07-18",
+  "macrostructure": "Ecosystem Index",
+  "theme": "Newsprint",
+  "enrichment": "user photograph (H2 diptych)",
+  "brief": "oss.vicente.services · Newsprint broadsheet — preserved as newsprint.html"
+ }
 ]

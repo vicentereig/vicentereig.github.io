@@ -3,87 +3,119 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Vicente Reig Rincón de Arellano · The Open-Source Works</title>
-  <meta name="description" content="The open-source works of Vicente Reig Rincón de Arellano — DSPy.rb, 7 command-line tools, and typed Ruby for the age of language models.">
-  <meta property="og:title" content="Vicente Reig Rincón de Arellano · The Open-Source Works">
-  <meta property="og:description" content="DSPy.rb, 7 command-line tools, and typed Ruby for the age of language models.">
+  <title>Vicente Reig Rincón de Arellano | Engineering leadership and open source</title>
+  <meta name="description" content="I’m a Fractional Engineering Lead. I help teams keep shipping through change. I also maintain DSPy.rb and build command-line tools.">
+  <meta property="og:title" content="Vicente Reig Rincón de Arellano | Engineering leadership and open source">
+  <meta property="og:description" content="I’m a Fractional Engineering Lead. I work alongside teams to change the systems their products depend on while they keep shipping.">
   <meta property="og:image" content="https://oss.vicente.services/images/vicente-reig-speaking.jpg">
+  <meta property="og:image:alt" content="Vicente Reig Rincón de Arellano speaking at a lectern.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://oss.vicente.services/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8e0d2'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='22' fill='%23191512'%3EV%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tokens.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f8f2'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Georgia,serif' font-weight='900' font-size='22' fill='%23136b4a'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/newsreader-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav class="nav page" aria-label="Primary">
-  <a class="nav__mark" href="/">Vicente Reig</a>
-  <a class="nav__cta" href="https://github.com/vicentereig">GitHub</a>
+<nav class="nav container" aria-label="Primary">
+  <div class="identity">
+    <a class="nav__mark" href="/" aria-label="Vicente Reig Rincón de Arellano, home">Vicente Reig<span> Rincón de Arellano</span></a>
+    <span class="nav__role">Fractional Engineering Lead</span>
+  </div>
+  <a class="nav__github" href="https://github.com/vicentereig">GitHub</a>
 </nav>
 
-<header class="page">
-  <figure class="fold">
+<header class="hero container">
+  <div class="hero__copy">
+    <h1>I help teams <mark>keep shipping</mark> through change.</h1>
+    <p class="lead">I work alongside your team from the first decision through deployment.</p>
+    <a class="hero__link" href="#work">See my work</a>
+  </div>
+  <figure class="portrait">
     <img src="images/vicente-reig-speaking.jpg" width="533" height="799" fetchpriority="high"
          alt="Vicente Reig Rincón de Arellano speaking at a lectern, a projected prompt template behind him.">
-    <figcaption><span class="orn">&#10059;</span> Prompts are programs.</figcaption>
+    <figcaption>Artificial Ruby Meetup, NYC, December 2025</figcaption>
   </figure>
 </header>
 
-<main>
-  <section class="story page" aria-labelledby="story-h">
-    <h1 id="story-h">The Ruby answer.</h1>
-    <p>DSPy.rb: Stanford&rsquo;s DSPy, in Ruby &mdash; signatures, modules, optimizers, no brittle prompt strings. Turns out other people were tired of prompting too.</p>
-    <div class="ctas">
-      <a class="btn btn--fill" href="/dspy.rb">Visit DSPy.rb</a>
-      <a class="btn btn--line" href="https://github.com/vicentereig/dspy.rb">Source</a>
+<main id="work">
+  <section class="ledger" aria-labelledby="ledger-h">
+    <div class="container spread">
+      <h2 id="ledger-h">Where did this charge come from?</h2>
+      <div class="prose">
+        <p>I’m a founding member of Netlify’s FINFRA team. Over the past year, we’ve reworked billing and metering to support growth from 10 million to 25 million users.</p>
+        <p>Before a launch, we ask product teams <a href="https://vicente.services/blog/2026/12/06/in-the-age-of-agents-these-are-the-things-i-expect-from-product-managers/">what to meter and when to start charging</a>. After launch, the ledger lets us trace each charge back to usage.</p>
+        <p>I wrote about <a href="https://vicente.services/blog/2026/08/22/batching-the-billing-ledger-small-trade-offs-with-high-impact/">when to write a batch of usage events</a>. Waiting lets us send fewer requests to S3, but delays the first events in the batch.</p>
+        <a class="reference" href="https://vicente.services">More of my work at vicente.services</a>
+      </div>
     </div>
   </section>
 
-  <div class="band" id="cli">
-    <section class="desk page" aria-labelledby="cli-h">
-      <h2 id="cli-h"><span class="orn">&#9670;</span> 7 CLIs. No dashboards.</h2>
-      <ul class="roster">
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/quaid">quaid</a> &mdash; export ChatGPT and Claude conversations locally.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/plausible-cli">plausible-cli</a> &mdash; Plausible Analytics for agents and humans.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/garmin-cli">garmin-cli</a> &mdash; your Garmin Connect data, from the terminal.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/whatsapp-cli">whatsapp-cli</a> &mdash; WhatsApp with a JSON interface.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/orb">orb</a> &mdash; Orb billing forensics.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/lf-cli">lf-cli</a> &mdash; Langfuse traces and metrics.</span></li>
-        <li><span class="orn">&#10059;</span><span class="desc"><a href="https://github.com/vicentereig/exa-ruby">exa-ruby</a> &mdash; typed client and CLI for Exa.ai search.</span></li>
-      </ul>
-    </section>
-  </div>
+  <section class="experiment container spread" aria-labelledby="story-h">
+    <div class="prose">
+      <h2 id="story-h">A weekend with DSPy.rb</h2>
+      <p>I maintain <a href="/dspy.rb">DSPy.rb</a>, a Ruby port of Stanford’s DSPy. Its signatures, modules and optimizers spare me the joys of hand-tuning prompts.</p>
+      <p>I built an <a href="https://vicente.services/blog/2025/08/11/training-medical-llm-predictors-process,-costs,-and-optimization-with-dspy.rb/">adverse drug event detector</a>. A larger test showed it missed subtler cases.</p>
+      <a class="reference" href="https://github.com/vicentereig/dspy.rb">DSPy.rb source</a>
+    </div>
+    <dl class="results" aria-label="Recall by sample size">
+      <div><dt>8 to 25 examples</dt><dd>100% <span>recall</span></dd></div>
+      <div><dt>200 examples</dt><dd>75% <span>recall</span></dd></div>
+    </dl>
+  </section>
 
-  <section class="desk page" id="typed" aria-labelledby="typed-h">
-    <h2 id="typed-h"><span class="orn">&#9670;</span> Typed. On purpose.</h2>
-    <ul class="typed">
-      <li><span class="orn">&#10059;</span><span><a href="/sorbet-baml">sorbet-baml</a> &mdash; Sorbet type definitions for BAML.</span></li>
-      <li><span class="orn">&#10059;</span><span><a href="https://github.com/vicentereig/dspy.rb/blob/main/lib/sorbet/toon/README.md">sorbet-toon</a> &mdash; typed Markdown tables for LLMs. Structs survive the round-trip.</span></li>
-      <li><span class="orn">&#10059;</span><span><a href="https://github.com/vicentereig/a2ui-rails">a2ui-rails</a> &mdash; Google&rsquo;s A2UI, ported to Rails on DSPy.rb and Turbo Streams.</span></li>
-      <li><span class="orn">&#10059;</span><span><a href="https://github.com/vicentereig/engineering">engineering</a> &mdash; Claude Code engineering skills.</span></li>
-      <li><span class="orn">&#10059;</span><span><a href="https://github.com/vicentereig/dspy-rb-skill">dspy-rb-skill</a> &mdash; a Claude Code skill for DSPy.rb work.</span></li>
+  <section class="tools container" id="cli" aria-labelledby="cli-h">
+    <div class="spread">
+      <h2 id="cli-h">Seven tools for the terminal</h2>
+      <div class="prose">
+        <p>After ten transatlantic flights in 2025, I built garmin-cli to see <a href="https://vicente.services/blog/2025/12/14/when-ai-replaces-dashboards/">how long recovery took</a>. About a week per trip, it turns out.</p>
+      </div>
+    </div>
+    <ul class="projects">
+      <li><a href="https://github.com/vicentereig/garmin-cli">garmin-cli</a> <span>Pull your activity and recovery data from Garmin Connect</span></li>
+      <li><a href="https://github.com/vicentereig/plausible-cli">plausible-cli</a> <span>Query Plausible Analytics directly or through an agent</span></li>
+      <li><a href="https://github.com/vicentereig/orb">orb</a> <span>Investigate billing discrepancies in Orb</span></li>
+      <li><a href="https://github.com/vicentereig/lf-cli">lf-cli</a> <span>Inspect Langfuse traces and metrics</span></li>
+      <li><a href="https://github.com/vicentereig/quaid">quaid</a> <span>Export ChatGPT and Claude conversations locally</span></li>
+      <li><a href="https://github.com/vicentereig/whatsapp-cli">whatsapp-cli</a> <span>Automate WhatsApp through a JSON interface</span></li>
+      <li><a href="https://github.com/vicentereig/exa-ruby">exa-ruby</a> <span>Search Exa.ai via CLI or typed Ruby client</span></li>
     </ul>
   </section>
 
-  <section class="about page" aria-labelledby="about-h">
-    <h2 id="about-h"><span class="orn">&#9670;</span> The author.</h2>
-    <p>Fractional product engineering leader &mdash; startups, bootstrap through Series&nbsp;B. Previously Apple, Atlassian, New&nbsp;Relic.</p>
-    <div class="links">
-      <a href="https://vicente.services">vicente.services</a>
-      <a href="https://x.com/highwayvaquero">@highwayvaquero</a>
-      <a href="https://linkedin.com/in/vicentereig">LinkedIn</a>
+  <section class="libraries" id="typed" aria-labelledby="typed-h">
+    <div class="container">
+      <h2 id="typed-h">Ruby and Rails</h2>
+      <ul class="projects">
+        <li><a href="https://github.com/vicentereig/sorbet-baml">sorbet-baml</a> <span>Sorbet type definitions for BAML</span></li>
+        <li><a href="https://github.com/vicentereig/dspy.rb/blob/main/lib/sorbet/toon/README.md">sorbet-toon</a> <span>Typed Markdown tables for language models. Structs survive the round trip.</span></li>
+        <li><a href="https://github.com/vicentereig/a2ui-rails">a2ui-rails</a> <span>A Rails port of Google’s A2UI with DSPy.rb and Turbo Streams</span></li>
+      </ul>
+      <h2>Claude Code skills</h2>
+      <ul class="projects">
+        <li><a href="https://github.com/vicentereig/engineering">engineering</a> <span>My collection of engineering skills for Claude Code</span></li>
+        <li><a href="https://github.com/vicentereig/dspy-rb-skill">dspy-rb-skill</a> <span>A skill for building with DSPy.rb</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about container spread" aria-labelledby="about-h">
+    <h2 id="about-h">Who runs it when I leave?</h2>
+    <div class="prose">
+      <p>I lead product engineering for startups, from bootstrapped companies through Series B. I’ve spent 20 years building software, including time at Apple, Atlassian and New Relic.</p>
+      <p>When I leave, I want everyone on your team to know why we built the system that way and how to change it.</p>
+      <div class="links">
+        <a href="https://x.com/highwayvaquero">@highwayvaquero</a>
+        <a href="https://linkedin.com/in/vicentereig">LinkedIn</a>
+      </div>
     </div>
   </section>
 </main>
 
-<footer class="foot">
-  <div class="page">
+<footer class="foot container">
+  <div class="colophon">
     <a href="https://github.com/vicentereig">github.com/vicentereig</a>
-    <span class="orn" aria-hidden="true">&#9670;</span>
-    <span>Open source. Licenses live in each repo.</span>
-    <span class="orn" aria-hidden="true">&#9670;</span>
+    <span>Each repository includes its open-source license.</span>
     <span>&copy; 2026</span>
   </div>
 </footer>
